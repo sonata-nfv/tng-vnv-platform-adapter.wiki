@@ -27,7 +27,7 @@ $ curl tng-vnv-platform-mngr/users
 ```
 
 * POST
-  This will register a new users for the VnV Platform Manager
+  This will register a new user for the VnV Platform Manager
   An example of the json you can send for this operation is the following:
 ```shell
     { 
