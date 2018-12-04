@@ -4,7 +4,7 @@ This wiki page is part of the [usage documentation](usage-documentation) of the 
 These are the operations for the service platforms management of the VnV Platform Manager
 
 ```shell
-$ curl tng-vnv-platform-mngr/sps
+$ curl tng-vnv-platform-mngr/service_platforms
 ```
 
 * GET
@@ -28,6 +28,7 @@ $ curl tng-vnv-platform-mngr/sps
 ```
 
 * POST
+
   This will register a new SP for the VnV Platform Manager
   An example of the json you can send for this operation is the following:
 ```shell
@@ -40,9 +41,10 @@ $ curl tng-vnv-platform-mngr/sps
 ```
 
 ```shell
-$ curl tng-vnv-platform-mngr/sps/<name>
+$ curl tng-vnv-platform-mngr/service_platforms/<name>
 ```
 * GET
+
   This will give the info of a registered SP for the VnV Platform Manager
     An example of the result of this command is the following:
 ```shell
@@ -56,42 +58,6 @@ $ curl tng-vnv-platform-mngr/sps/<name>
     ]
 ```
 
-```shell
-$ curl tng-vnv-platform-mngr/sps/type/<type>
-```
-* GET
-  This will give the info of a registered SP of type <type> for the VnV Platform Manager
-    An example of the result of this command is the following:
-```shell
-    [
-        [
-            "son1", 
-            "son1-url", 
-            "sonata", 
-            "aaaaaaaaaaaa"
-        ], 
-        [
-            "son2", 
-            "son2-url", 
-            "sonata", 
-            "bbbbbbb"
-        ]
-    ]
-```
-
-```shell
-$ curl tng-vnv-platform-mngr/sps/<name>/token
-```
-* GET
-  This will give the service token of a registered SP of name <name> for the VnV Platform Manager
-    An example of the result of this command is the following:
-```shell
-    [
-        [
-            "aaaaaaaaaaaa"
-        ]
-    ]
-```
 
 
 

@@ -4,9 +4,5 @@ We are using the Python and Flask for the development of this component, and its
 
 For your convenience, this page is just the entry point to the remaining usage documentation pages.
 
-* [App operations](flask-application);
-* [Users Operations](users);
 * [Service Platform Operations](sps);
 * [Adapters Operations](adapters);
-* [Sonata Adapter](sonata);
-* [OSM Adapter](osm);
