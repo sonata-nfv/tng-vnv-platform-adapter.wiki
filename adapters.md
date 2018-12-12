@@ -32,6 +32,9 @@ Upload a network service for a OSM SP.
 
 ```
     {
+        "username":"admin", 
+        "password":"admin", 
+        "project_id":"admin",
         "service" : "/media/sf_compartida/test_nsd.tar.gz"
     }
 ```
@@ -51,7 +54,10 @@ Upload a function for a OSM SP.
 
 ```
     {
-        "functions" : "/media/sf_compartida/test_vnfd.tar.gz"
+        "username":"test", 
+        "password":"test", 
+        "project_id":"test",
+        "function" : "/media/sf_compartida/test_vnfd.tar.gz"
     }
 ```
 
@@ -140,8 +146,11 @@ For Sonata
 For OSM
 ```
     {
+        "username":"test", 
+        "password":"test", 
+        "project_id":"test",
         "nsd_name" : "test_nsd",
-        "ns_name" : "test_nsd_instance",
+        "ns_name" : "test_ns",
         "vim_account" : "OS127"
     }
 ```
