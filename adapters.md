@@ -124,6 +124,25 @@ Gives the 'id' from that package from a Sonata SP
 
 
 
+```shell
+tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/status
+```
+
+Gives the info about a deployed Services in OSM SP's
+
+* POST
+
+For OSM
+```
+    {
+        "username":"admin", 
+        "password":"admin", 
+        "project_id":"admin",
+        "ns_id" : "04b8dabf-6cd5-48e2-84d1-793bdf7d07ba"
+    }
+```
+
+
 
 ```shell
 tng-vnv-platform-mngr/adapters/<service_platform>/instantiations
@@ -171,7 +190,10 @@ For Sonata
 For OSM
 ```
     {
-        "ns_name" : "test_nsd_instance"
+        "username":"admin", 
+        "password":"admin", 
+        "project_id":"admin",
+        "ns_id" : "3af19e7c-9e64-43c6-af66-795686d96294"
     }
 ```
 
