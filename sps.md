@@ -3,9 +3,9 @@ This wiki page is part of the [usage documentation](usage-documentation) of the 
 # Context
 These are the operations for the service platforms management of the VnV Platform Manager
 
-```shell
-$ curl tng-vnv-platform-mngr/service_platforms
-```
+
+## tng-vnv-platform-mngr/service_platforms
+
 
 * GET
   This will give the full list of registered service platforms for the VnV Platform Manager
@@ -40,9 +40,9 @@ $ curl tng-vnv-platform-mngr/service_platforms
     }
 ```
 
-```shell
-$ curl tng-vnv-platform-mngr/service_platforms/<name>
-```
+
+## tng-vnv-platform-mngr/service_platforms/<:name>
+
 * GET
 
   This will give the info of a registered SP for the VnV Platform Manager
