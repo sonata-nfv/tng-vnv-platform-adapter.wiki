@@ -64,7 +64,7 @@ Upload a function for a OSM SP.
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/services/<name>/<vendor>/<version>
+## tng-vnv-platform-mngr/adapters/<service_platform>/services/<:name>/<:vendor>/<:version>
 
 * GET
 
@@ -72,14 +72,14 @@ Gives the info about a Service in a Sonata SP
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/services/<name>/<vendor>/<version>/id
+## tng-vnv-platform-mngr/adapters/<service_platform>/services/<:name>/<:vendor>/<:version>/id
 
 * GET
 
 Gives the 'id' of a Service in a Sonata SP
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/services/<name>/<vendor>/<version>/instantiations
+## tng-vnv-platform-mngr/adapters/<service_platform>/services/<:name>/<:vendor>/<:version>/instantiations
 
 * GET
 
@@ -105,7 +105,7 @@ Upload a new package to a Sonata SP
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/packages/<name>/<vendor>/<version>
+## tng-vnv-platform-mngr/adapters/<service_platform>/packages/<:name>/<:vendor>/<:version>
 
 * GET
 
@@ -116,7 +116,7 @@ Gives the info from that package from a Sonata SP
 Delete from catalog that package from a Sonata SP
 
 
-##  tng-vnv-platform-mngr/adapters/<service_platform>/packages/<name>/<vendor>/<version>/id
+##  tng-vnv-platform-mngr/adapters/<service_platform>/packages/<:name>/<:vendor>/<:version>/id
 
 * GET
 
@@ -207,7 +207,7 @@ For OSM
 Gives the info of all Vims for that OSM SP
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/vims/<vim_name>
+## tng-vnv-platform-mngr/adapters/<service_platform>/vims/<:vim_name>
 
 
 * GET
