@@ -3,25 +3,25 @@ This wiki page is part of the [usage documentation](usage-documentation) of the 
 # Context
 These are the operations for the OSM adapter of the VnV Platform Manager
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/get_type
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/get_type
+
 * GET
 
 This gives the type of a service platform.
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/get_host
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/get_host
+
 * GET
 
 This gives the host of a service platform.
 
 
 
-```shell
-tng-vnv-platform-mngradapters/<service_platform>/services
-```
+
+## tng-vnv-platform-mngradapters/<service_platform>/services
+
 * GET
 
 This give the list of the network services of that SP.
@@ -40,9 +40,9 @@ Upload a network service for a OSM SP.
 ```
 
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/functions'
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/functions'
+
 * GET
 
 This give the list of the functions of that SP.
@@ -63,33 +63,33 @@ Upload a function for a OSM SP.
 
 
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/services/<name>/<vendor>/<version>
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/services/<name>/<vendor>/<version>
+
 * GET
 
 Gives the info about a Service in a Sonata SP
 
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/services/<name>/<vendor>/<version>/id
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/services/<name>/<vendor>/<version>/id
+
 * GET
 
 Gives the 'id' of a Service in a Sonata SP
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/services/<name>/<vendor>/<version>/instantiations
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/services/<name>/<vendor>/<version>/instantiations
+
 * GET
 
 List the instances of a Service in a Sonata SP
 
 
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/packages
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/packages
+
 * GET
 
 Gives the packages info from a Sonata SP
@@ -104,9 +104,9 @@ Upload a new package to a Sonata SP
 ```
 
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/packages/<name>/<vendor>/<version>
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/packages/<name>/<vendor>/<version>
+
 * GET
 
 Gives the info from that package from a Sonata SP
@@ -115,18 +115,18 @@ Gives the info from that package from a Sonata SP
 
 Delete from catalog that package from a Sonata SP
 
-```shell
- tng-vnv-platform-mngr/adapters/<service_platform>/packages/<name>/<vendor>/<version>/id
-```
+
+##  tng-vnv-platform-mngr/adapters/<service_platform>/packages/<name>/<vendor>/<version>/id
+
 * GET
 
 Gives the 'id' from that package from a Sonata SP
 
 
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/status
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/status
+
 
 Gives the info about a deployed Services in OSM SP's
 
@@ -144,9 +144,9 @@ For OSM
 
 
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/instantiations
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/instantiations
+
 * GET
 
 Gives the instances of that SP
@@ -198,26 +198,26 @@ For OSM
 ```
 
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/vims
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/vims
+
 
 * GET
 
 Gives the info of all Vims for that OSM SP
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/vims/<vim_name>
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/vims/<vim_name>
+
 
 * GET
 
 Gives the info of that Vim for that OSM SP
 
 
-```shell
-tng-vnv-platform-mngr/adapters/<service_platform>/get_token
-```
+
+## tng-vnv-platform-mngr/adapters/<service_platform>/get_token
+
 
 * POST
 
