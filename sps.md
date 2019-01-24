@@ -12,18 +12,24 @@ These are the operations for the service platforms management of the VnV Platfor
   An example of the result of this command is the following:
 ```shell
     [
-        [
-            "son1", 
-            "son1-url", 
-            "sonata", 
-            "aaaaaaaaaaaa"
-        ], 
-        [
-            "son2", 
-            "son2-url", 
-            "sonata", 
-            "bbbbbbb"
-        ]
+      [
+        "osm1",
+        "http://192.168.137.48",
+        "osm",
+        "admin",
+        "admin",
+        "admin",
+        "aaaaaaaaaaaa"
+      ],
+      [
+        "sonata1",
+        "http://192.168.137.44",
+        "sonata",
+        "sonata",
+        "sonata",
+        "sonata",
+        "aaaaaaaaaaaa"
+      ]
     ]
 ```
 
@@ -33,9 +39,12 @@ These are the operations for the service platforms management of the VnV Platfor
   An example of the json you can send for this operation is the following:
 ```shell
     { 
-        "name":"son1", 
-        "host":"son1-url", 
+        "name":"sonata3", 
+        "host":"http://192.168.137.44", 
         "type":"sonata",
+        "username":"sonata",
+        "password":"sonata",
+        "project_name": "sonata",
         "service_token":"aaaaaaaaaaaa" 
     }
 ```
