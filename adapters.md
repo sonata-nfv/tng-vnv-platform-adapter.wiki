@@ -217,3 +217,10 @@ This gives the service token of an OSM type SP. Also update that SP's service to
         "project_id":"admin"
     }
 ```
+
+####tng-vnv-platform-mngr/adapters/<service_platform>/packages/<package_id>/download
+
+* GET
+  
+Download the .tgo package from a Sonata SP
+
