@@ -1,17 +1,17 @@
-This wiki page is part of the [usage documentation](usage-documentation) of the [`tng-vnv-platform-mngr`](https://github.com/sonata-nfv/tng-vnv-platform-mngr) module.
+This wiki page is part of the [usage documentation](usage-documentation) of the [`tng-vnv-platform-adapter`](https://github.com/sonata-nfv/tng-vnv-platform-adapter) module.
 
 # Context
-These are the operations for the OSM adapter of the VnV Platform Manager
+These are the operations for the adapters of the VnV Platform Adapter
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/get_type
+####tng-vnv-platform-mngr/adapters/<service_platform>/get_type
 
 * GET
 
 This gives the type of a service platform.
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/get_host
+####tng-vnv-platform-mngr/adapters/<service_platform>/get_host
 
 * GET
 
@@ -20,7 +20,7 @@ This gives the host of a service platform.
 
 
 
-## tng-vnv-platform-mngradapters/<service_platform>/services
+####tng-vnv-platform-mngradapters/<service_platform>/services
 
 * GET
 
@@ -28,20 +28,17 @@ This give the list of the network services of that SP.
 
 * POST
 
-Upload a network service for a OSM SP.
+Upload a network service descriptor for an OSM SP.
 
 ```
     {
-        "username":"admin", 
-        "password":"admin", 
-        "project_id":"admin",
         "service" : "/media/sf_compartida/test_nsd.tar.gz"
     }
 ```
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/functions'
+####tng-vnv-platform-mngr/adapters/<service_platform>/functions'
 
 * GET
 
@@ -54,9 +51,6 @@ Upload a function for a OSM SP.
 
 ```
     {
-        "username":"test", 
-        "password":"test", 
-        "project_id":"test",
         "function" : "/media/sf_compartida/test_vnfd.tar.gz"
     }
 ```
@@ -64,7 +58,7 @@ Upload a function for a OSM SP.
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/services/<:name>/<:vendor>/<:version>
+####tng-vnv-platform-mngr/adapters/<service_platform>/services/<:name>/<:vendor>/<:version>
 
 * GET
 
@@ -72,14 +66,16 @@ Gives the info about a Service in a Sonata SP
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/services/<:name>/<:vendor>/<:version>/id
+####tng-vnv-platform-mngr/adapters/<service_platform>/services/<:name>/<:vendor>/<:version>/id
 
 * GET
 
 Gives the 'id' of a Service in a Sonata SP
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/services/<:name>/<:vendor>/<:version>/instantiations
+
+
+####tng-vnv-platform-mngr/adapters/<service_platform>/services/<:name>/<:vendor>/<:version>/instantiations
 
 * GET
 
@@ -88,7 +84,7 @@ List the instances of a Service in a Sonata SP
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/packages
+####tng-vnv-platform-mngr/adapters/<service_platform>/packages
 
 * GET
 
@@ -99,13 +95,13 @@ Gives the packages info from a Sonata SP
 Upload a new package to a Sonata SP
 ```
     {
-        "file" = "/home/luis/Desktop/repos/tng-y1-demo/tango/eu.5gtango.ns-squid.0.1.tgo"
+        "package": "/home/luis/Desktop/repos/tng-y1-demo/tango/eu.5gtango.ns-squid.0.1.tgo"
     }
 ```
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/packages/<:name>/<:vendor>/<:version>
+####tng-vnv-platform-mngr/adapters/<service_platform>/packages/<:name>/<:vendor>/<:version>
 
 * GET
 
@@ -116,7 +112,7 @@ Gives the info from that package from a Sonata SP
 Delete from catalog that package from a Sonata SP
 
 
-##  tng-vnv-platform-mngr/adapters/<service_platform>/packages/<:name>/<:vendor>/<:version>/id
+#### tng-vnv-platform-mngr/adapters/<service_platform>/packages/<:name>/<:vendor>/<:version>/id
 
 * GET
 
@@ -125,7 +121,7 @@ Gives the 'id' from that package from a Sonata SP
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/status
+####tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/status
 
 
 Gives the info about a deployed Services in OSM SP's
@@ -135,9 +131,6 @@ Gives the info about a deployed Services in OSM SP's
 For OSM
 ```
     {
-        "username":"admin", 
-        "password":"admin", 
-        "project_id":"admin",
         "ns_id" : "04b8dabf-6cd5-48e2-84d1-793bdf7d07ba"
     }
 ```
@@ -145,7 +138,7 @@ For OSM
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/instantiations
+####tng-vnv-platform-mngr/adapters/<service_platform>/instantiations
 
 * GET
 
@@ -165,9 +158,6 @@ For Sonata
 For OSM
 ```
     {
-        "username":"test", 
-        "password":"test", 
-        "project_id":"test",
         "nsd_name" : "test_nsd",
         "ns_name" : "test_ns",
         "vim_account" : "OS127"
@@ -190,16 +180,13 @@ For Sonata
 For OSM
 ```
     {
-        "username":"admin", 
-        "password":"admin", 
-        "project_id":"admin",
         "ns_id" : "3af19e7c-9e64-43c6-af66-795686d96294"
     }
 ```
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/vims
+####tng-vnv-platform-mngr/adapters/<service_platform>/vims
 
 
 * GET
@@ -207,7 +194,7 @@ For OSM
 Gives the info of all Vims for that OSM SP
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/vims/<:vim_name>
+####tng-vnv-platform-mngr/adapters/<service_platform>/vims/<:vim_name>
 
 
 * GET
@@ -216,7 +203,7 @@ Gives the info of that Vim for that OSM SP
 
 
 
-## tng-vnv-platform-mngr/adapters/<service_platform>/get_token
+####tng-vnv-platform-mngr/adapters/<service_platform>/get_token
 
 
 * POST
