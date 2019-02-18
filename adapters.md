@@ -32,10 +32,11 @@ Upload a network service descriptor for an OSM SP.
 
 ```
     {
-        "service" : "/media/sf_compartida/test_nsd.tar.gz"
+        "service" : "/media/sf_compartida/test_nsd.tar.gz",
+        "callback": "http://localhost:7000" (OPTIONAL)
     }
 ```
-
+If the param 'callback' exists, after launching the upload service descriptor, the Platform-Adapter will continue checking for the status of the upload and once it is 'ONBOARDED', it will send a message to the url specified.
 
 
 #### tng-vnv-platform-mngr/adapters/<service_platform>/functions'
@@ -51,10 +52,11 @@ Upload a function for a OSM SP.
 
 ```
     {
-        "function" : "/media/sf_compartida/test_vnfd.tar.gz"
+        "function" : "/media/sf_compartida/test_vnfd.tar.gz",
+        "callback": "http://localhost:7000" (OPTIONAL)
     }
 ```
-
+If the param 'callback' exists, after launching the upload function descriptor, the Platform-Adapter will continue checking for the status of the upload and once it is 'ONBOARDED', it will send a message to the url specified.
 
 
 
