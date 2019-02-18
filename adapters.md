@@ -160,9 +160,12 @@ For OSM
     {
         "nsd_name" : "test_nsd",
         "ns_name" : "test_ns",
-        "vim_account" : "OS127"
+        "vim_account" : "OS127",
+        "callback": "http://my_callback_url:6666" (OPTIONAL)
     }
 ```
+
+If the param 'callback' exists, after launching the instantiation, the Platform-Adapter will continue checking for the status of the Service, and once it is 'ACTIVE', it will send a message to the url specified.
 
 * DELETE
 
@@ -180,9 +183,12 @@ For Sonata
 For OSM
 ```
     {
-        "ns_id" : "3af19e7c-9e64-43c6-af66-795686d96294"
+        "ns_id" : "3af19e7c-9e64-43c6-af66-795686d96294",
+        "callback": "http://my_callback_url:6666" (OPTIONAL)
     }
 ```
+
+If the param 'callback' exists, after launching the termination, the Platform-Adapter will continue checking for the status of the Service, and once it finished, it will send a message to the url specified.
 
 
 
