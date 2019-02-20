@@ -4,7 +4,7 @@ This wiki page is part of the [usage documentation](usage-documentation) of the 
 These are the operations for the service platforms management of the VnV Platform Manager
 
 
-## tng-vnv-platform-mngr/service_platforms
+## tng-vnv-platform-adapter/service_platforms
 
 
 * GET
@@ -50,7 +50,7 @@ These are the operations for the service platforms management of the VnV Platfor
 ```
 
 
-## tng-vnv-platform-mngr/service_platforms/<:name>
+## tng-vnv-platform-adapter/service_platforms/<:name>
 
 * GET
 
