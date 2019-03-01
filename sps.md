@@ -59,14 +59,16 @@ These are the operations for the service platforms management of the VnV Platfor
   This will give the info of a registered SP for the VnV Platform Manager
     An example of the result of this command is the following:
 ```shell
-    [
-        [
-            "son1", 
-            "son1-url", 
-            "sonata", 
-            "aaaaaaaaaaaa"
-        ]
-    ]
+{
+  "name": "sonata-baaaacn",
+  "host": "http://qual-sp-bcn.5gtango.eu",
+  "type": "sonata",
+  "username": "admin",
+  "password": "admin",
+  "project_name": "admin",
+  "service_token": "service_token",
+  "monitoring_urls": "http://1.1.1.1:8585"
+}
 ```
 
 
