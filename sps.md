@@ -11,26 +11,28 @@ These are the operations for the service platforms management of the VnV Platfor
   This will give the full list of registered service platforms for the VnV Platform Manager
   An example of the result of this command is the following:
 ```shell
-    [
-      [
-        "osm1",
-        "http://192.168.137.48",
-        "osm",
-        "admin",
-        "admin",
-        "admin",
-        "aaaaaaaaaaaa"
-      ],
-      [
-        "sonata1",
-        "http://192.168.137.44",
-        "sonata",
-        "sonata",
-        "sonata",
-        "sonata",
-        "aaaaaaaaaaaa"
-      ]
-    ]
+[
+  {
+    "name": "sonata-1",
+    "host": "http://4.4.4.4:5845",
+    "type": "sonata",
+    "username": "admin",
+    "password": "admin",
+    "project_name": "admin",
+    "service_token": "service_token",
+    "monitoring_urls": "http://1.1.1.1:8585"
+  },
+  {
+    "name": "osm-1",
+    "host": "http://6.6.6.6:3232",
+    "type": "sonata",
+    "username": "admin",
+    "password": "admin",
+    "project_name": "admin",
+    "service_token": "service_token",
+    "monitoring_urls": "monitoring_urls"
+  }
+]
 ```
 
 * POST
@@ -45,7 +47,7 @@ These are the operations for the service platforms management of the VnV Platfor
         "username":"sonata",
         "password":"sonata",
         "project_name": "sonata",
-        "service_token":"aaaaaaaaaaaa" 
+        "monitoring_urls":http://1.1.1.1:8585”  (OPTIONAL)
     }
 ```
 
