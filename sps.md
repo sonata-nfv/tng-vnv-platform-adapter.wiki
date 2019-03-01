@@ -71,6 +71,10 @@ These are the operations for the service platforms management of the VnV Platfor
 }
 ```
 
+* DELETE
+
+  This will delete a registered SP for the VnV Platform Manager
+
 
 
 
