@@ -32,7 +32,7 @@ Upload a network service descriptor for an OSM SP.
 
 ```
     {
-        "service" : "/media/sf_compartida/test_nsd.tar.gz",
+        "service" : "/media/sf_compartida/test_nsd.yaml",
         "callback": "http://localhost:7000" (OPTIONAL)
     }
 ```
@@ -52,7 +52,7 @@ Upload a function for a OSM SP.
 
 ```
     {
-        "function" : "/media/sf_compartida/test_vnfd.tar.gz",
+        "function" : "/media/sf_compartida/test_vnfd.yaml",
         "callback": "http://localhost:7000" (OPTIONAL)
     }
 ```
@@ -226,9 +226,36 @@ This gives the service token of an OSM type SP. Also update that SP's service to
     }
 ```
 
-#### tng-vnv-platform-mngr/adapters/<service_platform>/packages/<package_id>/download
+#### tng-vnv-platform-mngr/adapters/packages/<package_id>/download
 
 * GET
   
-Download the .tgo package from a Sonata SP
+Download the .tgo package from the VnV Catalog
+
+#### tng-vnv-platform-mngr/adapters/packages/unzip-package'
+
+* POST
+
+Unzip a .tgo package. In this example it will be downloaded to '/app/packages/file'.
+
+```
+    {
+        "package":"/app/packages/file.tgo" 
+    }
+```
+
+#### tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/<id>/monitoring
+
+* GET
+
+Retrieve the instance's info needed by the monitoring manager.
+
+
+#### tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/<id>/ips'
+
+* GET
+
+Retrieve and OSM instance's  IPs
+
+
 
