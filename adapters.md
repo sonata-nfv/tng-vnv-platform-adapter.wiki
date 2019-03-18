@@ -244,14 +244,14 @@ Unzip a .tgo package. In this example it will be downloaded to '/app/packages/fi
     }
 ```
 
-#### tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/<id>/monitoring
+#### tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/< id >/monitoring
 
 * GET
 
 Retrieve the instance's info needed by the monitoring manager.
 
 
-#### tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/<id>/ips'
+#### tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/< id >/ips'
 
 * GET
 
