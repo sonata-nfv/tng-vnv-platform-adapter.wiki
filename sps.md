@@ -75,6 +75,21 @@ These are the operations for the service platforms management of the VnV Platfor
 
   This will delete a registered SP for the VnV Platform Manager
 
+* PATCH
+
+  Change the info about a registered SP.
+
+```shell
+{
+  "host": "http://qual-sp-bcn.5gtango.eu",
+  "type": "sonata",
+  "username": "admin",
+  "password": "admin",
+  "project_name": "admin",
+  "service_token": "service_token",
+  "monitoring_urls": "http://1.1.1.1:8585"
+}
+```
 
 
 
