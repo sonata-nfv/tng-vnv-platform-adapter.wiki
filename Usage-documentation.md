@@ -6,3 +6,4 @@ For your convenience, this page is just the entry point to the remaining usage d
 
 * [Service Platform Operations](sps);
 * [Adapters Operations](adapters);
+* [Curator - Platform adapter operations](curator);
