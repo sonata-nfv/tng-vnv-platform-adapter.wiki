@@ -7,7 +7,7 @@ These are the operations for the adapters of the VnV Platform Adapter with the C
 
 ## Get the package id
 
-#### tng-vnv-platform-mngr/adapters/packages/packages/<:name>/<:vendor>/<:version>/id
+#### tng-vnv-platform-mngr/adapters/packages/<:name>/<:vendor>/<:version>/id
 
 * GET
 
