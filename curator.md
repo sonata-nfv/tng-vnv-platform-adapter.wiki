@@ -100,6 +100,8 @@ If the param 'callback' exists, after launching the upload service descriptor, t
 After uploading the package, the SDK-Unpackager will put the the descriptors en the correct place. Then we need to retrieve the id of the Service to be able to instantiate it:
 
 
+## Getting Service id
+
 #### tng-vnv-platform-mngr/adapters/<service_platform>/services/<:name>/<:vendor>/<:version>
 
 * GET
@@ -114,7 +116,8 @@ Gives the info about a Service in a Sonata SP
 
 Gives the 'id' of a Service in a Sonata SP
 
-## Instantiang
+
+## Instantiating
 
 
 #### tng-vnv-platform-mngr/adapters/<service_platform>/instantiations
