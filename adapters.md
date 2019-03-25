@@ -169,9 +169,8 @@ For OSM
 
 If the param 'callback' exists, after launching the instantiation, the Platform-Adapter will continue checking for the status of the Service, and once it is 'ACTIVE', it will send a message to the url specified.
 
-* DELETE
+* TERMINATING a INSTANCE (Also POST Operation)
 
-DELETE a Instance for that SP
 
 For Sonata
 ```
