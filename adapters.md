@@ -169,8 +169,10 @@ For OSM
 
 If the param 'callback' exists, after launching the instantiation, the Platform-Adapter will continue checking for the status of the Service, and once it is 'ACTIVE', it will send a message to the url specified.
 
-* TERMINATING a INSTANCE (Also POST Operation)
 
+#### tng-vnv-platform-mngr/adapters/<service_platform>/instantiations/terminate
+
+* POST
 
 For Sonata
 ```
